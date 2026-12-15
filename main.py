@@ -1,7 +1,8 @@
 """Six Minutes to Three Strangers.
 
 One-line excuse for a missed 9 AM call: present, punctual, and confidently
-presenting in entirely the wrong meeting.
+presenting in entirely the wrong meeting. The excuse is the message itself:
+sendable as-is, no backstory, punchline in the final words.
 """
 
 import os
